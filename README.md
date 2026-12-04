@@ -1,6 +1,6 @@
 # Notes on Li–Liu positive spectral multiplicity
 
-These notes build on *A Conditional Proof of the Goldbach Conjecture* by Jiamin Li and Jianya Liu. We summarize our partial results to date on the multiplicity of positive eigenvalues of the Hardy operator studied in that paper. [Original paper](https://mrc.sdu.edu.cn/english/info/1018/1514.htm)
+These notes build on *A Conditional Proof of the Goldbach Conjecture* by Jiamin Li and Jianya Liu. For the arithmetic residual operator on the Hardy space studied in their paper, we give lower bounds on the number of positive eigenvalues strictly above a given threshold, counted with multiplicity. [Original paper](https://mrc.sdu.edu.cn/english/info/1018/1514.htm)
 
 ## Original problem
 
@@ -71,7 +71,7 @@ These Lean sources were checked with Lean 4.36.0, the Mathlib revision linked be
 
 # Li–Liu 正谱重数笔记
 
-本笔记以李嘉旻（Jiamin Li）和刘建亚（Jianya Liu）的论文《哥德巴赫猜想的假设性证明》为基础，围绕文中 Hardy 算子的正特征值重数问题，整理了我们目前得到的部分结果。[原论文](https://mrc.sdu.edu.cn/info/1018/2193.htm)
+本笔记以李嘉旻（Jiamin Li）和刘建亚（Jianya Liu）的论文《哥德巴赫猜想的假设性证明》为基础。对于文中 Hardy 空间上的算术余项算子，我们给出了若干下界，估计有多少个正特征值严格超过给定阈值，按重数计。[原论文](https://mrc.sdu.edu.cn/info/1018/2193.htm)
 
 ## 原题
 
