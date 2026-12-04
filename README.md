@@ -1,10 +1,10 @@
 # Notes on Li–Liu positive spectral multiplicity
 
-Under the local generalized Riemann hypothesis (GRH) and the small central prime-pair mass condition below, for every sufficiently large even $N$ the Hardy operator has at least $\lfloor319\sqrt{k}/250\rfloor$ eigenvalues above the original threshold, counted with multiplicity. At least $k$ eigenvalues exceed a lower threshold. **Whether at least $k$ eigenvalues exceed the original threshold remains open.**
+## Original problem
 
-## Assumptions and spectral bounds
+[L-goldbach-li-liu-miss-positive-rank](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/64c19718e1db6294b3c8b8565066e76b1379b12c/research/problems/goldbach/routes/li-liu-spectral/tasks/L-goldbach-li-liu-miss-positive-rank.json)
 
-Let $\sigma(N)$ denote the Goldbach singular series. Local GRH means that for every $d\mid N$, all zeros in the critical strip of the $L$-function of each primitive Dirichlet character modulo $d$ have real part $1/2$. Set $\rho(u)=\exp(-1/(u(1-u)))$ for $0<u<1$ and zero elsewhere, including the endpoints. Both integrals below are over the real line.
+Let $\sigma(N)$ denote the Goldbach singular series. The local generalized Riemann hypothesis (GRH) means that for every $d\mid N$, all zeros in the critical strip of the $L$-function of each primitive Dirichlet character modulo $d$ have real part $1/2$. Set $\rho(u)=\exp(-1/(u(1-u)))$ for $0<u<1$ and zero elsewhere, including the endpoints. Both integrals below are over the real line.
 
 $$
 k=\max\{1,\lfloor(\log N)^2\rfloor\},\qquad
@@ -18,6 +18,12 @@ $$
 \frac{1}{N}\sum_{\substack{1\le n<N\\3/8\le n/N\le5/8}}
 \theta(n)\theta(N-n)\ \le\ \frac{A\sigma(N)}{32k}.
 $$
+
+**Prove** that for every sufficiently large even $N$ satisfying local GRH and the central mass bound above, the Li–Liu Hardy operator has at least $k$ positive eigenvalues strictly greater than $\sigma(N)/(4\sqrt{U_k})$, counted with multiplicity. [Full Lean statement](lean/FrozenReduction.lean#L84)
+
+## Results proved so far
+
+We obtain the required count of $k$ at a lower threshold. At the original threshold, our bound is $\lfloor319\sqrt{k}/250\rfloor$. The count of $k$ at that threshold remains to be proved.
 
 | Threshold $t$ | Number of eigenvalues strictly above $t$ (with multiplicity) | Lean theorem |
 |---|---|---|
@@ -64,11 +70,11 @@ These Lean sources were checked with Lean 4.36.0, the Mathlib revision linked be
 
 # Li–Liu 正谱重数笔记
 
-在局部广义黎曼假设（GRH）和下述中央素数配对小质量条件下，对每个充分大的偶数 $N$，Hardy 算子在原题门槛以上至少有 $\lfloor319\sqrt{k}/250\rfloor$ 个特征值，按重数计。在较低门槛上，已证明至少有 $k$ 个。**在原题门槛上证明至少有 $k$ 个，仍是开放问题。**
+## 原题
 
-## 假设与谱下界
+[L-goldbach-li-liu-miss-positive-rank](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/64c19718e1db6294b3c8b8565066e76b1379b12c/research/problems/goldbach/routes/li-liu-spectral/tasks/L-goldbach-li-liu-miss-positive-rank.json)
 
-令 $\sigma(N)$ 表示哥德巴赫奇异级数。局部 GRH 指对每个 $d\mid N$，模 $d$ 的本原狄利克雷特征标的 $L$ 函数在临界带内的零点均有实部 $1/2$。取 $\rho(u)=\exp(-1/(u(1-u)))$ 于 $0<u<1$，区间以外及端点取零。下式中的积分均取遍实轴。
+令 $\sigma(N)$ 表示哥德巴赫奇异级数。局部广义黎曼假设（GRH）指对每个 $d\mid N$，模 $d$ 的本原狄利克雷特征标的 $L$ 函数在临界带内的零点均有实部 $1/2$。取 $\rho(u)=\exp(-1/(u(1-u)))$ 于 $0<u<1$，区间以外及端点取零。下式中的积分均取遍实轴。
 
 $$
 k=\max\{1,\lfloor(\log N)^2\rfloor\},\qquad
@@ -82,6 +88,12 @@ $$
 \frac{1}{N}\sum_{\substack{1\le n<N\\3/8\le n/N\le5/8}}
 \theta(n)\theta(N-n)\ \le\ \frac{A\sigma(N)}{32k}.
 $$
+
+**求证：** 对每个充分大、满足局部 GRH 及上述中央质量上界的偶数 $N$，Li–Liu Hardy 算子至少有 $k$ 个正特征值严格大于 $\sigma(N)/(4\sqrt{U_k})$，按重数计。[完整 Lean 命题](lean/FrozenReduction.lean#L84)
+
+## 已证明的结果
+
+在较低阈值下，我们已得到题目要求的 $k$ 个特征值。在原阈值下，目前证明的数量下界是 $\lfloor319\sqrt{k}/250\rfloor$，达到 $k$ 个仍待证明。
 
 | 门槛 $t$ | 严格大于 $t$ 的特征值个数（按重数计） | Lean 定理 |
 |---|---|---|
