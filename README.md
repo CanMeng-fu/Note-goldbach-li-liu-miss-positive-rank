@@ -1,6 +1,8 @@
 # Notes on Li–Liu positive spectral multiplicity
 
-These notes build on *A Conditional Proof of the Goldbach Conjecture* by Jiamin Li and Jianya Liu. For the arithmetic residual operator on the Hardy space studied in their paper, we give lower bounds on the number of positive eigenvalues strictly above a given threshold, counted with multiplicity. [Original paper](https://mrc.sdu.edu.cn/english/info/1018/1514.htm)
+These notes build on *A Conditional Proof of the Goldbach Conjecture* by Jiamin Li and Jianya Liu. We explore how many positive eigenvalues of the arithmetic residual operator on the Hardy space in their paper lie strictly above a given threshold, counted with multiplicity. [Original paper](https://mrc.sdu.edu.cn/english/info/1018/1514.htm)
+
+**Work in progress.** We are sharing these notes for others working on the problem. We used AI assistance, including OpenAI Codex, to explore proof ideas, work on the Lean code, run checks and draft the exposition. The original problem remains unresolved in these notes. Our interpretation of the paper, the way we translated its definitions into Lean, or the arguments presented here may contain errors. Before relying on a result, please compare its assumptions and Lean statement with the original paper.
 
 ## Original problem
 
@@ -23,9 +25,9 @@ $$
 
 **Prove** that for every sufficiently large even $N$ satisfying local GRH and the central mass bound above, the Li–Liu Hardy operator has at least $k$ positive eigenvalues strictly greater than $\sigma(N)/(4\sqrt{U_k})$, counted with multiplicity. [Full Lean statement](lean/FrozenReduction.lean#L84)
 
-## Results proved so far
+## Partial results in Lean
 
-We obtain the required count of $k$ at a lower threshold. At the original threshold, our bound is $\lfloor319\sqrt{k}/250\rfloor$. The count of $k$ at that threshold remains to be proved.
+Under the assumptions above, the Lean statements linked below give a lower bound of $k$ at a lower threshold and $\lfloor319\sqrt{k}/250\rfloor$ at the original threshold. We have yet to prove the count of $k$ at the original threshold.
 
 | Threshold $t$ | Number of eigenvalues strictly above $t$ (with multiplicity) | Lean theorem |
 |---|---|---|
@@ -71,7 +73,9 @@ These Lean sources were checked with Lean 4.36.0, the Mathlib revision linked be
 
 # Li–Liu 正谱重数笔记
 
-本笔记以李嘉旻（Jiamin Li）和刘建亚（Jianya Liu）的论文《哥德巴赫猜想的假设性证明》为基础。对于文中 Hardy 空间上的算术余项算子，我们给出了若干下界，估计有多少个正特征值严格超过给定阈值，按重数计。[原论文](https://mrc.sdu.edu.cn/info/1018/2193.htm)
+本笔记以李嘉旻（Jiamin Li）和刘建亚（Jianya Liu）的论文《哥德巴赫猜想的假设性证明》为基础。我们探讨文中 Hardy 空间上的算术余项算子有多少个正特征值严格超过给定阈值，按重数计。[原论文](https://mrc.sdu.edu.cn/info/1018/2193.htm)
+
+**这是一份未完成的研究笔记，供研究这一问题的读者参考。** 我们使用了包括 OpenAI Codex 在内的 AI 工具，协助探索证明思路、编写和检查 Lean 代码，以及起草说明。我们尚未解决原题。对原论文的理解、从论文定义到 Lean 表述的转换，以及笔记中的论证，都可能有误。若要引用或使用某项结果，请先对照原论文核查相应的假设和 Lean 命题。
 
 ## 原题
 
@@ -94,9 +98,9 @@ $$
 
 **求证：** 对每个充分大、满足局部 GRH 及上述中央质量上界的偶数 $N$，Li–Liu Hardy 算子至少有 $k$ 个正特征值严格大于 $\sigma(N)/(4\sqrt{U_k})$，按重数计。[完整 Lean 命题](lean/FrozenReduction.lean#L84)
 
-## 已证明的结果
+## Lean 中的阶段性结果
 
-在较低阈值下，我们已得到题目要求的 $k$ 个特征值。在原阈值下，目前证明的数量下界是 $\lfloor319\sqrt{k}/250\rfloor$，达到 $k$ 个仍待证明。
+在上述假设下，下表所列 Lean 命题给出的数量下界，在较低阈值下为 $k$，在原题阈值下为 $\lfloor319\sqrt{k}/250\rfloor$。我们尚未证明原题阈值下的数量能达到 $k$。
 
 | 门槛 $t$ | 严格大于 $t$ 的特征值个数（按重数计） | Lean 定理 |
 |---|---|---|
