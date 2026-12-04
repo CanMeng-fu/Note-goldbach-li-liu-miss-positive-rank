@@ -15,7 +15,7 @@ theorem vector_add {N M : ℕ} (hm : 0 < M)
   subst h
   exact testVector_add N M hm f g F G H _ (by norm_num) hab
 
--- The comparison of the Mellin pairings follows Fu's fixed-scale test combination.
+-- The comparison of the Mellin pairings follows Leiming Fu's fixed-scale test combination.
 theorem vector_smul (N M : ℕ) (mp : 0<M)
     (hab : (1/9 : ℝ) ∈ Set.Ioo (alpha N) beta) (r : ℝ) (f h : ℝ → ℝ)
     (hf : FiniteModelWeight f) (hh : FiniteModelWeight h)

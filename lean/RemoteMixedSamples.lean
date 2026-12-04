@@ -6,7 +6,7 @@ open Finset GoldbachSpectral435 GoldbachSpectral435.FiniteDiscrepancy LiLiuResid
 
 noncomputable section
 
-/-- Real polarization of Fu's arithmetic contribution. -/
+/-- Real polarization of Leiming Fu's arithmetic contribution. -/
 def mixedArithmetic (N M : ℕ) (f g : ℝ → ℝ) : ℝ :=
   ((arithmetic N M (f + g)).re - (arithmetic N M (f - g)).re) / 4
 
