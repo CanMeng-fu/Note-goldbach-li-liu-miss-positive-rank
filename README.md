@@ -53,7 +53,7 @@ Transferring this $k$-dimensional estimate to the original threshold still requi
 
 These Lean sources were checked with Lean 4.36.0, the Mathlib revision linked below, and upstream modules adapted for compatibility. The linked theorems in the tables are entry points for reading. Recompilation requires the corresponding external modules, including the upstream GRH library for the Perron results.
 
-- **Jiamin Li and Jianya Liu** introduced the residual Hardy operator studied here in *A Conditional Proof of the Goldbach Conjecture*. [Original paper](https://mrc.sdu.edu.cn/english/info/1018/1514.htm)
+- Building on *A Conditional Proof of the Goldbach Conjecture* by Jiamin Li and Jianya Liu, we present partial results on the multiplicity of positive eigenvalues of the Hardy operator studied in their paper. [Original paper](https://mrc.sdu.edu.cn/english/info/1018/1514.htm)
 - These notes use **Ziyu Zhou**’s Lean formalization of the conditional Goldbach results and the analytic number theory modules in the companion library. [Conditional Goldbach](https://github.com/subfish-zhou/conditional-goldbach-lean/tree/c55db645f3b4aed00374fe4aa1fcee2428c88c4b) · [Goldbach Lean](https://github.com/subfish-zhou/goldbach-lean/tree/24490c2ab7787238f816d771c9176411dcbda503)
 - The integer-dilation identity follows **Leiming Fu**’s proof. [Proof source](https://github.com/RaymondVoldemortFu/li-liu-spectral-hypotheses-lean/blob/56090686f4dcc16147ea74548d52184b2cfa89cb/Analytic435/FiniteDiscrepancy.lean) · [Citation metadata](https://github.com/RaymondVoldemortFu/li-liu-spectral-hypotheses-lean/blob/56090686f4dcc16147ea74548d52184b2cfa89cb/CITATION.cff)
 - The Perron modules use the readable edition of the GRH library. **Luke Sernau** published the upstream edition, which credits **Levent Alpöge** and Claude for the underlying proof. [Upstream revision](https://github.com/lsernau/grh-lean/commit/72fead102f663d5c7a407964a13dc0cf9d977207) · [Library used here](https://github.com/CGandGameEngineLearner/goldbach-proofs/tree/d58f6d5a062001ea8878cb5fe39f46394613d789/lean/Migrated/lsernau/grh-lean/grh_show_term)
@@ -117,7 +117,7 @@ $$
 
 这些 Lean 源码在 Lean 4.36.0、下列 Mathlib 版本和经兼容性调整的上游模块环境中核验。阅读可从上表的定理开始。重新编译需要相应的外部模块，Perron 部分还需要上游的 GRH 库。
 
-- **李嘉旻（Jiamin Li）和刘建亚（Jianya Liu）** 在《哥德巴赫猜想的假设性证明》中引入了本笔记研究的 Hardy 残差算子。[原论文](https://mrc.sdu.edu.cn/info/1018/2193.htm)
+- 本笔记以李嘉旻（Jiamin Li）和刘建亚（Jianya Liu）的论文《哥德巴赫猜想的假设性证明》为基础，围绕文中 Hardy 算子的正特征值重数问题，整理了我们目前得到的部分结果。[原论文](https://mrc.sdu.edu.cn/info/1018/2193.htm)
 - 本笔记使用 **Ziyu Zhou** 对条件性哥德巴赫结论的 Lean 形式化，以及配套库中的解析数论模块。[Conditional Goldbach](https://github.com/subfish-zhou/conditional-goldbach-lean/tree/c55db645f3b4aed00374fe4aa1fcee2428c88c4b) · [Goldbach Lean](https://github.com/subfish-zhou/goldbach-lean/tree/24490c2ab7787238f816d771c9176411dcbda503)
 - 整数膨胀公式沿用 **Leiming Fu** 的证明。[证明源码](https://github.com/RaymondVoldemortFu/li-liu-spectral-hypotheses-lean/blob/56090686f4dcc16147ea74548d52184b2cfa89cb/Analytic435/FiniteDiscrepancy.lean) · [作者引用信息](https://github.com/RaymondVoldemortFu/li-liu-spectral-hypotheses-lean/blob/56090686f4dcc16147ea74548d52184b2cfa89cb/CITATION.cff)
 - Perron 模块使用 GRH 库的可读版。上游版本由 **Luke Sernau** 发布，其中将原证明归于 **Levent Alpöge** 和 Claude。[上游版本](https://github.com/lsernau/grh-lean/commit/72fead102f663d5c7a407964a13dc0cf9d977207) · [本笔记所用的库](https://github.com/CGandGameEngineLearner/goldbach-proofs/tree/d58f6d5a062001ea8878cb5fe39f46394613d789/lean/Migrated/lsernau/grh-lean/grh_show_term)
